@@ -1,0 +1,2 @@
+access(all) resource R { }
+access(all) fun f() {}

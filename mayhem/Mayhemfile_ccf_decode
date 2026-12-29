@@ -1,0 +1,9 @@
+project: savantenvs/cadence
+target: ccf_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ccf_decode/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-out/bin/ccf_decode
+    libfuzzer: true
+    timeout: 10

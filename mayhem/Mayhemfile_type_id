@@ -1,0 +1,9 @@
+project: savantenvs/cadence
+target: type_id
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/type_id/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-out/bin/type_id
+    libfuzzer: true
+    timeout: 10

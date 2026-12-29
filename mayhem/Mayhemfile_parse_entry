@@ -1,0 +1,9 @@
+project: savantenvs/cadence
+target: parse_entry
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse_entry/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-out/bin/parse_entry
+    libfuzzer: true
+    timeout: 10
